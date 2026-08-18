@@ -18,11 +18,8 @@
 
 ### 🚀 Tech Stack
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-00cfff?style=for-the-badge&logo=flutter&logoColor=0b1020" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-009dff?style=for-the-badge&logo=dart&logoColor=ffffff" alt="Dart" />
   <img src="https://img.shields.io/badge/Python-00ff9c?style=for-the-badge&logo=python&logoColor=0b1020" alt="Python" />
   <img src="https://img.shields.io/badge/Kotlin-7f52ff?style=for-the-badge&logo=kotlin&logoColor=ffffff" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/MySQL-081120?style=for-the-badge&logo=mysql&logoColor=00cfff" alt="MySQL" />
   <img src="https://img.shields.io/badge/MicroPython-2B2E33?style=for-the-badge&logo=python&logoColor=00ff9c" alt="MicroPython" />
   <img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi" alt="Raspberry Pi Pico" />
 </p>
